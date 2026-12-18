@@ -1,0 +1,14 @@
+.venv/
+.private-data/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+artifacts/
+dist/
+model/
+output/
+
+# The original HOMO-MEX data must be obtained from the organizers.
+data/*.csv

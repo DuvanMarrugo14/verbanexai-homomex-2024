@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "HomoMex24: VerbaNexAI's HOMO-MEX 2024 system"
+type: software
+version: 0.2.0
+license: MIT
+repository-code: "https://github.com/DuvanMarrugo14/verbanexai-homomex-2024"
+authors:
+  - family-names: Marrugo-Tobon
+    given-names: Duvan Andres
+    orcid: "https://orcid.org/0009-0002-9537-0209"
+  - family-names: Gonzalez-Henao
+    given-names: Roger David
+    orcid: "https://orcid.org/0000-0002-0877-7063"
+preferred-citation:
+  type: conference-paper
+  title: "VerbaNexAI Lab at HOMO-MEX 2024: Multiclass and Multilabel Detection of LGBTQ+ Phobic Content Using Transformers"
+  authors:
+    - family-names: Gonzalez-Henao
+      given-names: Roger David
+      orcid: "https://orcid.org/0000-0002-0877-7063"
+    - family-names: Marrugo-Tobon
+      given-names: Duvan Andres
+      orcid: "https://orcid.org/0009-0002-9537-0209"
+    - family-names: Martinez-Santos
+      given-names: Juan Carlos
+      orcid: "https://orcid.org/0000-0003-2755-0718"
+    - family-names: Puertas
+      given-names: Edwin
+      orcid: "https://orcid.org/0000-0002-0758-1851"
+  collection-title: "Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2024)"
+  year: 2024
+  url: "https://ceur-ws.org/Vol-3756/HOMO-MEX2024_paper7.pdf"
